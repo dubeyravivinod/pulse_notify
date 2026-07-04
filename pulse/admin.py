@@ -1,3 +1,6 @@
 from django.contrib import admin
+from .models import UserProfile, PriceAlert, NotificationLog
 
-# Register your models here.
+admin.site.register(UserProfile)
+admin.site.register(PriceAlert)
+admin.site.register(NotificationLog)
