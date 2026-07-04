@@ -8,3 +8,7 @@ db.sqlite3
 venv/
 celerybeat-schedule
 celerybeat.pid
+.claude
+CLAUDE.md
+docs/*
+project.pdf
