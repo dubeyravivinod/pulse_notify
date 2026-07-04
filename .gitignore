@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+db.sqlite3
+*.egg-info/
+.venv/
+venv/
+celerybeat-schedule
+celerybeat.pid
